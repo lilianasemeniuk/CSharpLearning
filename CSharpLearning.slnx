@@ -1,2 +1,5 @@
 <Solution>
+  <Folder Name="/Section04-NonPrimitiveTypes/">
+    <Project Path="Section04-NonPrimitiveTypes/Calculator/Calculator.csproj" />
+  </Folder>
 </Solution>
