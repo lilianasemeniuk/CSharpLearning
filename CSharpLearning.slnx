@@ -2,4 +2,7 @@
   <Folder Name="/Section04-NonPrimitiveTypes/">
     <Project Path="Section04-NonPrimitiveTypes/Calculator/Calculator.csproj" />
   </Folder>
+  <Folder Name="/Section05-ControlFlow/">
+    <Project Path="Section05-ControlFlow/Exercises/Exercises.csproj" />
+  </Folder>
 </Solution>
