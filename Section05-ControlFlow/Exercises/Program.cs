@@ -4,6 +4,7 @@ class Program
 {
     static void Main(string[] args)
     {
-        Exercise1.Run();
+        //Exercise1.Run();
+        Exercise2.Run();
     }
 }
