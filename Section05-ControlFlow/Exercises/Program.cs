@@ -6,6 +6,7 @@ class Program
     {
         //Exercise1.Run();
         //Exercise2.Run();
-        Exercise3.Run();
+        //Exercise3.Run();
+        Exercise4.Run();
     }
 }
